@@ -40,9 +40,19 @@ header {
 
 }
 
+.teste {
+    background-color: rgba(47, 222, 120, 0.363);
+    width: 100%;
+    padding: 25px;
+
+    teste a {
+        color: rgb(39, 25, 7);
+    }
+}
+
 .navigation nav a {
     font-size: 15px;
-     color: rgb(58, 59, 38);
+    color: rgb(58, 59, 38);
     text-decoration: none;
     margin: 45px;
     position: relative;
